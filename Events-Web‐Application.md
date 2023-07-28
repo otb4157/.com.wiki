@@ -1,3 +1,5 @@
+**Assignment 1**
+
 Project Tittle: Events Web-Application
 
 The events Web-Application is basically a online application that will be accessible through the web via web browsers where clients or users can visit, and check the events schedules of various events within the Coastal region.
@@ -9,3 +11,5 @@ This Web Application will allow users to navigate around it and see the various 
 Risks:
 Awareness of the functions of the web-application, access to internet by the users, lac of electronic devices i.e, phones, tablets and computers to allow them to access the internet. Users may have difficulties in locating the exact location of the event and perhaps the inability to afford to pay for the event fees.
 
+**Assignment 2**
+Use case diagram
